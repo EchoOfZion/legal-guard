@@ -24,6 +24,22 @@ Trigger this skill whenever you encounter **any** of the following:
 - Drafting or sending an email on the user's behalf that constitutes acceptance ("We accept your offer", "We agree to the terms")
 - Submitting a form that includes agreement language in fine print
 
+**Free trial and subscription sign-ups:**
+- Any registration flow that collects payment information, even if labeled "free trial" or "no charge today"
+- Checkout flows with auto-renewal language in fine print
+
+**Terms of service updates:**
+- "Our terms have changed" banners or modals requiring acknowledgment
+- Privacy policy update acceptance gates — new terms may include arbitration clauses or expanded data sharing
+
+**Contributor License Agreements (CLAs):**
+- CLA bot prompts on GitHub pull requests ("Please sign our CLA to contribute")
+- Any IP assignment or copyright transfer prompted during open-source contribution flows
+
+**Smart contract / Web3 signing requests:**
+- `eth_signTypedData`, `personal_sign`, or equivalent wallet signature requests
+- Any DeFi transaction confirmation that transfers value or grants contract permissions — these are irreversible on-chain
+
 **Contract-adjacent documents:**
 - Service Agreements, NDAs, SAFTs, term sheets, SOWs, or any formal contract
 - Phrases like "I agree," "Confirm the agreement," or "Proceed with the contract"
